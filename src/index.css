@@ -2,9 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
+/* Smooth scrolling is handled by Lenis (see src/lib/scroll.js);
+   a CSS scroll-behavior here would fight with it. */
+
+/* Keep anchored sections clear of the fixed navbar */
+section[id] {
+  scroll-margin-top: 80px;
 }
 
 /* Global styles */
@@ -13,14 +16,24 @@ body {
   background: #0a0a0a;
   color: white;
   font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 html, body {
-  overflow-x: hidden;
+  overflow-x: clip;
   width: 100%;
+}
+
+::selection {
+  background: #d4af37;
+  color: #000;
+}
+
+:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 3px;
 }
 
 /* Headings */
 .font-serif {
   font-family: "Playfair Display", serif;
 }
-

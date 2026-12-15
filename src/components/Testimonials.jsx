@@ -27,7 +27,7 @@ export default function Testimonials() {
   return (
     <motion.section
       id="reviews"
-      className="max-w-7xl mx-auto px-10 lg:px-16 py-24"
+      className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-16 py-24"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
@@ -42,7 +42,7 @@ export default function Testimonials() {
           Testimonials
         </p>
 
-        <h2 className="font-serif text-5xl font-bold">
+        <h2 className="font-serif text-4xl sm:text-5xl font-bold">
           What Our Clients Say
         </h2>
 
@@ -65,7 +65,7 @@ export default function Testimonials() {
               scale: 1.02,
             }}
             transition={{ duration: 0.35 }}
-            className="group bg-[#111111] rounded-3xl border border-[#D4AF37]/10 p-8 hover:border-[#D4AF37] hover:shadow-[0_0_30px_rgba(212,175,55,0.15)]"
+            className="group bg-[#111111] rounded-3xl border border-[#D4AF37]/10 p-8 hover:border-[#D4AF37] hover:shadow-[0_0_30px_rgba(212,175,55,0.15)] transition-[border-color,box-shadow] duration-300"
           >
             {/* Stars */}
             <motion.div

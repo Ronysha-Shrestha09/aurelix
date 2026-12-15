@@ -27,7 +27,7 @@ export default function Features() {
   return (
     <motion.section
       id="features"
-      className="max-w-7xl mx-auto px-8 lg:px-16 py-24"
+      className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-16 py-24"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
@@ -43,7 +43,7 @@ export default function Features() {
           Why Choose Us
         </p>
 
-        <h2 className="font-serif text-5xl font-bold">
+        <h2 className="font-serif text-4xl sm:text-5xl font-bold">
           Why Choose Aurelix
         </h2>
 
@@ -67,7 +67,7 @@ export default function Features() {
               scale: 1.02,
             }}
             transition={{ duration: 0.35 }}
-            className="group bg-[#111111] border border-[#D4AF37]/10 rounded-3xl p-10 text-center hover:border-[#D4AF37] hover:shadow-[0_0_30px_rgba(212,175,55,0.15)]"
+            className="group bg-[#111111] border border-[#D4AF37]/10 rounded-3xl p-10 text-center hover:border-[#D4AF37] hover:shadow-[0_0_30px_rgba(212,175,55,0.15)] transition-[border-color,box-shadow] duration-300"
           >
             {/* Icon */}
             <motion.div

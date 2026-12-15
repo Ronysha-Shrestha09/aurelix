@@ -1,11 +1,11 @@
 import { motion } from "framer-motion";
 import { containerVariants, fadeUp } from "../animations/variants";
 
-export default function CTA() {
+export default function CTA({ onContact }) {
   return (
     <motion.section
       id="contact"
-      className="max-w-7xl mx-auto px-8 lg:px-16 py-20"
+      className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-16 py-20"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
@@ -13,7 +13,7 @@ export default function CTA() {
     >
       <motion.div
         variants={fadeUp}
-        className="bg-[#111111] rounded-[40px] border border-[#D4AF37]/20 p-14 text-center"
+        className="bg-[#111111] rounded-[40px] border border-[#D4AF37]/20 px-6 py-12 sm:p-14 text-center"
       >
         <motion.p
           variants={fadeUp}
@@ -42,26 +42,20 @@ export default function CTA() {
           variants={fadeUp}
           className="mt-10 flex justify-center gap-4 flex-wrap"
         >
-          <motion.button
-            whileHover={{
-              scale: 1.04,
-              y: -3,
-            }}
+          <motion.a
+            href="#collection"
+            whileHover={{ scale: 1.04, y: -3 }}
             whileTap={{ scale: 0.97 }}
             className="bg-[#D4AF37] text-black px-8 py-4 rounded-full font-semibold"
           >
             Shop Collection
-          </motion.button>
+          </motion.a>
 
           <motion.button
-            whileHover={{
-              scale: 1.04,
-              y: -3,
-              backgroundColor: "#D4AF37",
-              color: "#000",
-            }}
+            onClick={onContact}
+            whileHover={{ scale: 1.04, y: -3 }}
             whileTap={{ scale: 0.97 }}
-            className="border border-[#D4AF37] px-8 py-4 rounded-full"
+            className="border border-[#D4AF37] px-8 py-4 rounded-full hover:bg-[#D4AF37] hover:text-black transition-colors duration-300"
           >
             Contact Us
           </motion.button>

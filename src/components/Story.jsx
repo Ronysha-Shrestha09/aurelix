@@ -11,13 +11,13 @@ export default function Story() {
   return (
     <motion.section
       id="story"
-      className="max-w-7xl mx-auto px-8 lg:px-16 py-20"
+      className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-16 py-20"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
     >
-      <div className="grid lg:grid-cols-2 gap-24 items-center">
+      <div className="grid lg:grid-cols-2 gap-12 lg:gap-24 items-center">
 
         {/* Left Side */}
         <motion.div
@@ -33,7 +33,8 @@ export default function Story() {
           >
             <img
               src={StoryWatch}
-              alt="Luxury Watch"
+              alt="Aurelix watch in detail"
+              loading="lazy"
               className="w-full max-w-[400px] rounded-3xl shadow-2xl"
             />
           </motion.div>
@@ -51,7 +52,7 @@ export default function Story() {
 
           <motion.h2
             variants={fadeRight}
-            className="font-serif text-5xl font-bold leading-tight mb-8"
+            className="font-serif text-4xl sm:text-5xl font-bold leading-tight mb-8"
           >
             Crafted For Those <br /> Who Value Time
           </motion.h2>
@@ -76,19 +77,16 @@ export default function Story() {
             blending sophisticated design with unmatched reliability.
           </motion.p>
 
-          <motion.button
-            variants={fadeUp}
-            whileHover={{
-              scale: 1.03,
-              y: -3,
-              backgroundColor: "#D4AF37",
-              color: "#000",
-            }}
-            whileTap={{ scale: 0.97 }}
-            className="border border-[#D4AF37] px-8 py-3 rounded-full"
-          >
-            Discover Our Story
-          </motion.button>
+          <motion.div variants={fadeUp}>
+            <motion.a
+              href="#collection"
+              whileHover={{ scale: 1.03, y: -3 }}
+              whileTap={{ scale: 0.97 }}
+              className="inline-block border border-[#D4AF37] px-8 py-3 rounded-full hover:bg-[#D4AF37] hover:text-black transition-colors duration-300"
+            >
+              Explore the Collection
+            </motion.a>
+          </motion.div>
 
         </motion.div>
 

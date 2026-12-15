@@ -28,7 +28,7 @@ export default function Parallax() {
       {/* Parallax background layer */}
       <motion.div
         style={{ y: yBg }}
-        className="absolute inset-0 scale-125"
+        className="absolute inset-0 scale-125 will-change-transform"
       >
         <img
           src={StoryWatch}

@@ -47,29 +47,25 @@ export default function Hero() {
 
           <motion.div
             variants={fadeUp}
-            transition={{ delay: 0.2 }}
             className="flex flex-wrap gap-4 mt-10"
           >
-            <motion.button
+            <motion.a
+              href="#collection"
               whileHover={{ scale: 1.05, y: -3 }}
               whileTap={{ scale: 0.96 }}
               className="bg-[#D4AF37] text-black px-7 py-3 rounded-full font-semibold"
             >
               Explore Collection
-            </motion.button>
+            </motion.a>
 
-            <motion.button
-              whileHover={{
-                scale: 1.05,
-                y: -3,
-                backgroundColor: "#D4AF37",
-                color: "#000",
-              }}
+            <motion.a
+              href="#story"
+              whileHover={{ scale: 1.05, y: -3 }}
               whileTap={{ scale: 0.96 }}
-              className="border border-[#D4AF37] px-7 py-3 rounded-full"
+              className="border border-[#D4AF37] px-7 py-3 rounded-full hover:bg-[#D4AF37] hover:text-black transition-colors duration-300"
             >
               Learn More
-            </motion.button>
+            </motion.a>
           </motion.div>
         </motion.div>
 
@@ -93,7 +89,7 @@ export default function Hero() {
                 repeat: Infinity,
                 ease: "easeInOut",
               }}
-              className="absolute inset-0 rounded-full bg-[#D4AF37]/10 blur-3xl scale-125"
+              className="absolute inset-0 rounded-full bg-[#D4AF37]/10 blur-3xl scale-125 will-change-transform"
             />
 
             {/* Circle */}
@@ -101,8 +97,9 @@ export default function Hero() {
 
               <motion.img
                 src={HeroWatch}
-                alt="Luxury Rolex"
-                className="w-full h-full object-cover"
+                alt="Aurelix luxury watch"
+                fetchpriority="high"
+                className="w-full h-full object-cover will-change-transform"
                 animate={{
                   y: [0, -15, 0],
                 }}
